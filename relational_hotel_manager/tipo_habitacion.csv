@@ -1,0 +1,5 @@
+"tipo_id","nombre_tipo","precio","descripcion_tipo","capacidad"
+1,"Simple",35.0,"Habitación con cama individual y escritorio",1
+2,"Doble",55.0,"Habitación con dos camas y vista a la ciudad",2
+3,"Suite",95.0,"Cama King Size, Jacuzzi y balcón privado",2
+4,"Matrimonial",75.0,"Cama King Size, aire acondicionado y vista a la ciudad.",2
